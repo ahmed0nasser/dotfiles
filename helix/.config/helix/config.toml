@@ -1,1 +1,4 @@
 theme = "nightfox"
+
+[editor.soft-wrap]
+enable = true
