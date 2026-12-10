@@ -24,6 +24,10 @@ alias hx=helix
 # pnpm
 set -gx PNPM_HOME "/home/ahmed/.local/share/pnpm"
 if not string match -q -- $PNPM_HOME $PATH
-  set -gx PATH "$PNPM_HOME" $PATH
+    set -gx PATH "$PNPM_HOME" $PATH
+end
+set -gx PNPM_BIN "/home/ahmed/.local/share/pnpm/bin"
+if not string match -q -- $PNPM_BIN $PATH
+    set -gx PATH "$PNPM_BIN" $PATH
 end
 # pnpm end
