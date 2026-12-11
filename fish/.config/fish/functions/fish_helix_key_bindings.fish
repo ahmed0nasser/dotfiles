@@ -97,6 +97,10 @@ function fish_helix_key_bindings --description 'Helix-like key bindings for fish
     bind --preset -M visual alt-\; swap-selection-start-stop
     bind --preset -M visual x end-of-line
     bind --preset -M visual % beginning-of-buffer swap-selection-start-stop end-of-buffer
+    bind --preset -M visual g,h beginning-of-line
+    bind --preset -M visual g,l end-of-line
+    bind --preset -M visual g,g beginning-of-buffer
+    bind --preset -M visual g,e end-of-buffer
 end
 
 # Copy the selection to the kill ring without changing the command line
