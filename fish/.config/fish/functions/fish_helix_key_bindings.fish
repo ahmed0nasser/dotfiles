@@ -33,7 +33,7 @@ function fish_helix_key_bindings --description 'Helix-like key bindings for fish
     bind --preset -M insert ctrl-\[ $on_escape
 
     # Normal mode: moving the cursor collapses the selection onto it
-    for m in h,backward-char left,backward-char l,forward-single-char right,forward-single-char \
+    for m in h,backward-char left,backward-char l,forward-char right,forward-char \
             0,beginning-of-line home,beginning-of-line g,h,beginning-of-line \
             \$,end-of-line end,end-of-line g,l,end-of-line \
             g,g,beginning-of-buffer g,e,end-of-buffer
